@@ -14,4 +14,4 @@ export default defineConfig({
 });
 ```
 
-For a full list of the available Less variables, refer to [this file](https://github.com/ant-design/ant-design/blob/master/components/style/themes/default.less). If you need a variable that isn't available in the file, feel free to open an issue on Ant Design and let them know.
+For a full list of the available Less variables, refer to [this file](https://github.com/ant-design/ant-design/blob/master/components/style/themes/default.less). If you need a variable that isn't available in the file, feel free to open an issue on [Ant Design](https://github.com/ant-design/ant-design) and let them know.

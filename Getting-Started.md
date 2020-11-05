@@ -1,4 +1,4 @@
-So you have a brand new Saleor API up and running, and would like to hook it up with Alt Storefront. Note that Alt Storefront currently supports version 2.10 of the Saleor core. Support for new Saleor core versions will be added after major releases. With that out of the way, let's get started!
+So you have a brand new Saleor API up and running, and would like to hook it up with Alt Storefront. Note that Alt Storefront currently supports version 2.11 of the Saleor core. Support for new Saleor core versions will be added after major releases. With that out of the way, let's get started!
 
 First, you need to clone the Alt Storefront project. At a minimum, the following environment variables should be set. You may create a `.env.local` file in the root of the project for your local development convenience. Feel free to change the values depending on your needs.
 ```env

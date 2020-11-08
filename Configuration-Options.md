@@ -9,6 +9,9 @@ This should contain the address of your Saleor core's graphql URL. For example, 
 ### ENDPOINT_ORIGIN
 This should contain the address of your Saleor core deployment. For example, `http://localhost:8000/` (without `/graphql` at the end). This is used for letting the browser know that it should "preconnect" to your Saleor API, thereby speeding up the storefront a little.
 
+### STORAGE_ORIGIN
+The address of your media files storage server. For example, an Amazon S3 bucket configured to store your Saleor images. This setting is used only for speed optimizations in the browser. It does not actually determine where your images will be loaded from. Read more about preconnecting [here](https://web.dev/uses-rel-preconnect/)
+
 ### SITE_NAME
 Name of your store. Try to keep it short. Alt Storefront UI has not been optimized or tested for long store names.
 
@@ -18,8 +21,17 @@ Description or tag line of your store. Used in the SEO metadata. This is what se
 ### GA_CODE
 Optional Google Analytics tracking code.
 
+### GTM_CODE
+Optional Google Tag Manager tracking code. A sample tag manager container is included in the project root folder with full support for Google Ecommerce tracking. If used, `GA_CODE` is not needed.
+
 ### BAIDU_CODE
 Optional Baidu Analytics tracking code.
+
+### MEILISEARCH_URL
+Optional MeiliSearch server URL. MeiliSearch is used to display search suggestions as the user types.
+
+### MEILISEARCH_KEY
+Optional MeiliSearch API key. It is recommended to provide your MeiliSearch public key. Leave empty if no master key has been set on your MeiliSearch server.
 
 ### SENTRY_DSN
 Optional identifier for integrating with Sentry error monitoring tool.

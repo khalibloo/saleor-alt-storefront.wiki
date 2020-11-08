@@ -8,3 +8,5 @@ Welcome to the saleor-alt-storefront wiki!
 - Internationalization and localization
 - Deploying on Heroku
 - Google Enhanced Ecommerce
+- MeiliSearch integration
+

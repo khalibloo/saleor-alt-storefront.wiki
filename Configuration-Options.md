@@ -3,10 +3,10 @@ Alt Storefront configuration options are controlled via a handful of easy-to-edi
 # Environment Variables
 These can be configured locally by creating a `.env.local` file in the root of the project and editing it as needed. In production, your host will likely have a dashboard through which you can modify these options. Note: Heroku calls them "Config Vars".
 
-### ENDPOINT
+### API_URI
 This should contain the address of your Saleor core's graphql URL. For example, `http://localhost:8000/graphql/`.
 
-### ENDPOINT_ORIGIN
+### API_ORIGIN
 This should contain the address of your Saleor core deployment. For example, `http://localhost:8000/` (without `/graphql` at the end). This is used for letting the browser know that it should "preconnect" to your Saleor API, thereby speeding up the storefront a little.
 
 ### STORAGE_ORIGIN
